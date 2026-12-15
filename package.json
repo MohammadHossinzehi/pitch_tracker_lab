@@ -1,0 +1,17 @@
+{
+  "name": "pitch_tracker_lab",
+  "version": "1.0.0",
+  "description": "Monophonic pitch estimation from first principles in zero dependency JavaScript: YIN, pYIN with HMM Viterbi decoding, McLeod MPM, cepstrum and HPS, with a benchmark, CLI and live browser tuner.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "pitch": "bin/pitch.js" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node bench/bench.js",
+    "demo": "node scripts/serve.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["pitch detection", "yin", "pyin", "mpm", "f0", "audio", "dsp", "tuner"],
+  "license": "MIT"
+}
